@@ -1,0 +1,45 @@
+# Q&A Dashboard Frontend
+
+Next.js frontend for the Q&A Dashboard application.
+
+## Setup
+
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Create a `.env.local` file from `.env.local.example`:
+```bash
+cp .env.local.example .env.local
+```
+
+3. Update `.env.local` if needed (defaults should work for local development):
+- `NEXT_PUBLIC_API_URL`: Backend API URL (default: http://localhost:8000)
+- `NEXT_PUBLIC_WS_URL`: WebSocket URL (default: ws://localhost:8000/ws)
+
+4. Run the development server:
+```bash
+npm run dev
+```
+
+The app will be available at `http://localhost:3000`
+
+## Pages
+
+- `/` - Home page with navigation
+- `/login` - Login page
+- `/register` - Registration page
+- `/forum` - Main Q&A forum (accessible to guests and logged-in users)
+
+## Features
+
+- Real-time question updates via WebSocket
+- Form validation using XMLHttpRequest (via axios)
+- Guest users can view, post, and answer questions
+- Admin users can mark questions as answered
+- Escalation system (escalated questions appear at top)
+- AI suggestion feature (RAG integration)
+- Responsive design
+
+
